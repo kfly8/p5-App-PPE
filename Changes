@@ -1,6 +1,8 @@
 Revision history for Perl extension App-PPE
 
 {{$NEXT}}
+    - Do not add an empty line after a line which is not an error.
+    - Correct the example of --help.
 
     - Require Perl 5.24, use versions like v1.2.3, and release via GitHub Actions.
 
