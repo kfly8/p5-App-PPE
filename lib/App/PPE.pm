@@ -1,9 +1,9 @@
 package App::PPE;
-use 5.008001;
+use 5.024000;
 use strict;
 use warnings;
 
-our $VERSION = "0.04";
+our $VERSION = "v0.40.0";
 
 use Parse::ErrorString::Perl;
 use Term::ANSIColor qw//;

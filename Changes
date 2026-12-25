@@ -2,6 +2,8 @@ Revision history for Perl extension App-PPE
 
 {{$NEXT}}
 
+    - Require Perl 5.24, use versions like v1.2.3, and release via GitHub Actions.
+
 0.04 2017-12-02T13:12:17Z
 
     - upload cpan
