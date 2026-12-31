@@ -11,7 +11,7 @@ use ExtUtils::MakeMaker 6.64;
 my %WriteMakefileArgs = (
     NAME     => 'App::PPE',
     DISTNAME => 'App-PPE',
-    VERSION  => 'v0.41.1',
+    VERSION  => 'v0.41.2',
     EXE_FILES => [glob('script/*'), glob('bin/*')],
     CONFIGURE_REQUIRES => {
   "ExtUtils::MakeMaker" => "6.64"
